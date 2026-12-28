@@ -1,6 +1,6 @@
 # 字爆隊
 
-五款 iPad 國文遊戲的設計報告，三十個方案都能直接玩。
+十款 iPad 國文遊戲的設計報告，四十五個方案都能直接玩。
 
 打開：<https://chouedwin.github.io/zibao/>
 
